@@ -186,16 +186,6 @@ GET  /api/health
 
 ---
 
-## Screenshots
-
-> _Add screenshots of the running application here before publishing._
-
-| Home / Translator | History | Favorites |
-|---|---|---|
-| `docs/screenshots/home.png` | `docs/screenshots/history.png` | `docs/screenshots/favorites.png` |
-
----
-
 ## Deployment
 
 ### Backend → Render
